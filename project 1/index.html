@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Finance Manager</title>
+  
+  
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css" />
+  
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="logo" href="img/logo.png">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">FinanceManager</div>
+    <ul class="nav-links">
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#signup" class="cta">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Take Control of Your Student Finances</h1>
+      <p>Automated expense categorization, predictive spending analysis, goal tracking, and real-time budget alerts—all in one dashboard.</p>
+      <a href="#signup" class="cta-btn">Get Started Free</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?fit=crop&w=600&q=80" alt="Student finance dashboard" />
+    </div>
+  </header>
+
+  <section id="features" class="features">
+    <h2>Key Features</h2>
+    <div class="feature-list">
+      <div class="feature-item">
+        <h3>Automated Categorization</h3>
+        <p>AI classifies your expenses for simple organization and insights.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Predictive Analysis</h3>
+        <p>See forecasted spending based on your history and trends.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Goal Tracking</h3>
+        <p>Visualize progress with easy goal setting and milestone updates.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Budget Alerts</h3>
+        <p>Instant notifications if your spending exceeds set thresholds.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="dashboard" class="dashboard-preview">
+    <h2>Analytics Dashboard</h2>
+    <div class="dashboard-mockup">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?fit=crop&w=600&q=80" alt="Dashboard Mockup" />
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>Why Choose FinanceManager?</h2>
+    <p>Built for students. Designed for simplicity and power. Secure, responsive, and ready to support your financial journey.</p>
+  </section>
+
+  <section id="signup" class="signup-form">
+    <form action="/submit.php">
+      <h2>Sign Up</h2>
+      <div>
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Enter Name" required />
+      </div>
+
+      <div>
+        <label for="dob">Date of Birth</label>
+        <input id="dob" type="date" required />
+      </div>
+
+      <div>
+        <label for="gender">Gender</label>
+        <select id="gender" required>
+          <option value="" disabled selected>Select Gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="ph">Phone</label>
+        <input id="ph" type="tel" placeholder="Enter Phone" required />
+      </div>
+
+      <div>
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Enter Email" required />
+      </div>
+
+      <div>
+        <input id="terms" type="checkbox" required />
+        <label for="terms">I agree to the terms and conditions</label>
+      </div>
+
+      <div>
+        <label for="comments">Comments</label>
+        <textarea id="comments" placeholder="Enter your comments" rows="4"></textarea>
+      </div>
+
+      <div>
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <div>© 2025 FinanceManager. All rights reserved.</div>
+      <div>
+        <a href="#">Privacy</a> |
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Link to external JavaScript before closing body tag -->
+  <script src="script.js"></script>
+</body>
+</html>
